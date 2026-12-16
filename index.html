@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf6ec">
+<title>여기였을지도 · 앱 지원</title>
+<meta name="description" content="지나온 길과 머문 곳을 기록하는 iPhone 여행 수첩. 사용 방법과 개발자 연락처를 확인하세요.">
+<link rel="icon" href="seal.png">
+<style>
+  * { box-sizing: border-box }
+  body { margin:0; background:#faf6ec; color:#2c2923; font:1rem/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere }
+  main { margin:auto; width:min(40rem,88%); position:relative; padding:clamp(4rem,11vh,7rem) 0 2rem }
+  main::before { content:""; position:absolute; right:1%; top:0; width:2rem; height:3.7rem; background:#962f1c; clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%) }
+  h1,h2 { font-family:"Iowan Old Style","AppleMyungjo","Nanum Myeongjo","Batang",serif; line-height:1.35; letter-spacing:-.04em }
+  h1 { margin:0; font-size:clamp(2rem,7vw,3.15rem) }
+  img { width:.8em; height:.8em; vertical-align:-.04em; margin-left:.25em }
+  header p { color:#635c50; margin:.65rem 0 0; font-size:1.08rem }
+  h2 { font-size:1.35rem; margin:2.7rem 0 .65rem }
+  details { border-top:1px solid #cfc6b6 }
+  details:last-of-type { border-bottom:1px solid #cfc6b6 }
+  summary { cursor:pointer; font-weight:600; padding:.9rem 0; display:flex; justify-content:space-between; gap:1rem; line-height:1.6 }
+  summary::-webkit-details-marker { display:none }
+  summary::after { content:"＋"; color:#92321f }
+  details[open] summary::after { content:"−" }
+  details p { margin:0 1.3rem 1.2rem 0; color:#514b41 }
+  a { color:#8b2b1b; text-underline-offset:.23em }
+  a:focus-visible,summary:focus-visible { outline:2px solid #8b2b1b; outline-offset:3px }
+  footer { border-top:1px solid #cfc6b6; margin-top:2.6rem; padding-top:1rem; color:#645d52; font-size:.93rem }
+</style>
+<main>
+  <header>
+    <h1>여기였을지도<img src="seal.png" alt="" width="40" height="40"></h1>
+    <p>지나온 길과 머문 곳을 담는 iPhone 여행 수첩</p>
+  </header>
+  <h2>사용 안내</h2>
+  <details>
+    <summary>여행 기록을 시작하려면 어떻게 하나요?</summary>
+    <p>홈에서 ‘새 여행’을 만들고 수첩을 열어 ‘기록 시작’을 누르세요. 정확한 위치를 허용하면 화면을 잠가도 기록이 이어집니다. 여행을 마칠 때는 ‘기록 종료’를 눌러 저장하세요.</p>
+  </details>
+  <details>
+    <summary>인터넷이 끊겨도 기록할 수 있나요?</summary>
+    <p>위치 신호가 잡히면 인터넷 없이도 경로를 저장할 수 있습니다. 지도 배경은 연결이 필요할 수 있고, 지하나 실내에서는 위치가 일부 빠질 수 있습니다.</p>
+  </details>
+  <details>
+    <summary>사진을 핀으로 남기려면 어떻게 하나요?</summary>
+    <p>홈의 책갈피를 누르고 ‘공통 설정’에서 ‘사진 자동 핀’을 켜세요. 사진 접근을 허용하면 기록 중 찍은 사진이 핀으로 표시됩니다. 핀을 누르면 사진을 볼 수 있습니다.</p>
+  </details>
+  <details>
+    <summary>여행 기록을 따로 보관할 수 있나요?</summary>
+    <p>저장한 기록을 열고 ‘기록 설정’에서 ‘기록 공유’를 선택하세요. 경로는 GPX, 전체 기록은 JSON으로 보관할 수 있습니다. 공유할 때는 파일에 위치와 시간이 포함될 수 있으니 받는 사람을 확인하세요.</p>
+  </details>
+  <h2>개발자 연락처</h2>
+  <a href="mailto:ksg3452@gmail.com">ksg3452@gmail.com</a>
+  <footer>made by sean</footer>
+</main>
+</html>
