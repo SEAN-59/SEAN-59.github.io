@@ -19,7 +19,7 @@
   p { margin:.5rem 0 .8rem }
   a { color:#8b2b1b; text-underline-offset:.23em }
   a:focus-visible { outline:2px solid #8b2b1b; outline-offset:3px }
-  .date { color:#635b50; font-size:.94rem; margin-bottom:1.8rem }
+  .date { color:#635b50; font-size:.94rem; margin-bottom:.6rem }
   article { scroll-margin-block-start:1rem }
   article + article { margin-top:3.5rem; border-top:1px solid #cfc6b6; padding-top:1.3rem }
   article:lang(en) { word-break:normal }
@@ -32,6 +32,14 @@
   td b, th span { display:block; margin-bottom:.3rem }
   th span { color:#625647; font-size:.94rem; font-weight:400; margin-top:.4rem }
   .history { margin:0; padding-left:1.3rem }
+  .revision { border-left:3px solid #993627; padding:.1rem 1rem; margin:1.1rem 0 1.8rem; background:#f3ecdf; clear:both; font-size:.96rem; line-height:1.65 }
+  .revision p { margin:.6rem 0 }
+  .revision b { color:#862d1d }
+  details { margin:.65rem 0 1rem }
+  summary { color:#862d1d; cursor:pointer; padding:.4rem 0; text-decoration:underline; text-underline-offset:.2em }
+  summary:focus-visible { outline:2px solid #8b2b1b; outline-offset:3px }
+  details[open] { border-block:1px solid #cfc6b6; padding:.6rem 0; margin-bottom:1.5rem }
+  details[open] summary { font-weight:650 }
   @media (max-width:48rem) {
     table, tbody, tr, th[scope=row], td { display:block }
     thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
@@ -49,8 +57,15 @@
   <header><b>여기였을지도<img src="seal.png" alt=""></b><a lang="en" href="#en">English</a></header>
   <article id="ko" lang="ko">
     <h1>개인정보처리방침</h1>
-    <p class="date">시행일: 2026년 12월 17일</p>
-    <p><strong>회원가입 없이 사용합니다. 여행 기록은 이 iPhone에 저장됩니다.</strong> 앱은 여행 경로, 핀, 메모와 사진을 개발자 서버로 보내거나 광고 요청에 넣지 않습니다.</p>
+    <p class="date">시행일 <time datetime="2027-01-03">2027년 1월 3일</time> · 한국 시간</p>
+    <aside class="revision" aria-label="개정 안내">
+      <p><b>개정 안내</b> · <time datetime="2026-12-26">2026년 12월 26일</time></p>
+      <p>여행 앨범에서 사진을 조회·공유·삭제하는 방법과 삭제한 여행·기록의 복원 기간을 안내합니다. 지도 검색에 쓰이는 정보와 설정 메뉴도 반영했습니다.</p>
+    </aside>
+    <details>
+      <summary>2027년 1월 2일까지 적용되는 방침 보기</summary>
+      <p class="date">2026년 12월 17일 ~ 2027년 1월 2일 · 한국 시간</p>
+      <p><strong>회원가입 없이 사용합니다. 여행 기록은 이 iPhone에 저장됩니다.</strong> 앱은 여행 경로, 핀, 메모와 사진을 개발자 서버로 보내거나 광고 요청에 넣지 않습니다.</p>
     <p>사용자가 iCloud 백업이나 기기 백업을 켠 경우 앱 기록이 백업에 포함될 수 있습니다. 백업의 보관과 삭제는 Apple 계정과 기기 설정에서 관리합니다.</p>
     <h2>여행을 기록할 때</h2>
     <p>앱은 ‘앱을 사용하는 동안’ 위치 권한을 요청합니다. ‘항상’ 권한은 요청하지 않습니다. 정확한 위치를 허용하고 기록을 시작하면 화면을 잠그거나 다른 앱을 사용하는 동안에도 위치를 기록합니다. 기록을 종료하면 위치 수집을 멈춥니다. 정확한 위치를 끄면 기록을 시작하거나 이어갈 수 없습니다.</p>
@@ -68,9 +83,9 @@
     <p>동의 여부와 관계없이 개인 맞춤 광고를 요청하지 않고, 광고 SDK의 기기 위치 서비스 기반 대략적 위치 수집과 게시자 자체 ID 사용도 꺼 두었습니다. 개인정보 선택 안내는 광고 측정과 부정 사용 방지 등 비개인화 광고 처리에 관한 선택을 위한 것이며, 동의해도 개인 맞춤 광고가 켜지지 않습니다.</p>
     <p>Google과 광고 파트너는 IP 주소로 대략적인 지역을 추정할 수 있습니다. 광고 SDK는 앱 범위 기기 식별자 또는 같은 개발자의 앱에서 공통으로 쓰이는 기기 식별자와 사용자의 개인정보 선택 정보를 기기에 저장할 수 있습니다.</p>
     <p>해당 지역에서 앱의 ‘설정 → 광고 개인정보 설정’이 표시되면 선택을 확인하고 변경할 수 있습니다. 미국의 지원 대상 주에서는 개인정보 판매 또는 공유를 거부할 수 있습니다. 거부해도 여행을 기록할 수 있으며 광고가 제한되거나 표시되지 않을 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google의 정보 사용 방식</a></p>
-    <h2 id="transfers-ko">제3자 처리와 국외 이전</h2>
+    <h2 id="old-transfers-ko">제3자 처리와 국외 이전</h2>
     <p>아래 기능을 사용할 때 필요한 정보가 인터넷을 통해 각 서비스에 전송되어 국외에서 처리될 수 있습니다. 제공자 이름을 누르면 해당 개인정보처리방침과 문의 방법을 확인할 수 있습니다.</p>
-    <table aria-labelledby="transfers-ko">
+    <table aria-labelledby="old-transfers-ko">
       <thead><tr><th scope="col">제공자와 국가</th><th scope="col">전송 시점·항목과 목적</th><th scope="col">보유 기간과 거부 방법</th></tr></thead>
       <tbody>
         <tr>
@@ -102,12 +117,89 @@
     <p>변경 사항은 적용일 7일 전부터 이 페이지에 게시합니다.</p>
     <h2>변경 이력</h2>
     <ul class="history"><li>2026년 12월 17일 · 최초 시행</li></ul>
+    </details>
+    <p><strong>회원가입 없이 사용합니다. 여행 기록과 앨범 설정은 이 iPhone에 저장됩니다.</strong> 앱은 여행 경로, 핀, 메모, 사진과 앨범 설정을 개발자 서버로 보내거나 광고 요청에 넣지 않습니다.</p>
+    <p>사용자가 iCloud 백업이나 기기 백업을 켠 경우 여행 기록과 앨범 설정이 백업에 포함될 수 있습니다. 백업의 보관과 삭제는 Apple 계정과 기기 설정에서 관리합니다.</p>
+    <h2>여행을 기록할 때</h2>
+    <p>앱은 ‘앱을 사용하는 동안’ 위치 권한을 요청합니다. ‘항상’ 권한은 요청하지 않습니다. 정확한 위치를 허용하고 기록을 시작하면 화면을 잠그거나 다른 앱을 사용하는 동안에도 위치를 기록합니다. 기록을 종료하면 위치 수집을 멈춥니다. 정확한 위치를 끄면 기록을 시작하거나 이어갈 수 없습니다.</p>
+    <p>위치와 시각, 시간대, 위치 정확도, 기기에서 제공하는 고도와 속도로 이동 경로와 거리, 머문 곳과 시간을 계산합니다. 여행 이름과 국가, 기록 제목, 경로, 이동 방식, 핀, 메모와 수정 내역을 기기에 보관합니다.</p>
+    <p>운동 및 피트니스 접근을 허용하면 이동 방식과 전철의 출발·정차를 추정합니다. 동작 정보 원본은 저장하지 않고 추정 결과만 기록합니다. 허용하지 않아도 위치를 기록할 수 있습니다.</p>
+    <p>기록이 중단된 원인을 확인하기 위해 시작·종료, 권한 변경, 저장 오류 등 최근 48건의 상태와 시각을 기기에 따로 보관합니다. 여기에 위치, 사진 정보, 메모는 담지 않으며 백업과 기록 공유에서도 제외합니다.</p>
+    <h2>여행 앨범과 사진 핀</h2>
+    <p>사진 접근은 선택 사항입니다. 여행 앨범에서 ‘사진 접근 허용’을 누르거나 ‘사진 핀 자동 추가’를 켤 때 iOS에 사진 보관함 읽기·쓰기 권한을 요청합니다. 제한된 접근을 허용하면 선택한 사진만 볼 수 있습니다. 앨범의 ‘사진 선택’에서 범위를 조정하거나 iPhone 설정에서 권한을 변경할 수 있습니다. 권한을 거부해도 여행 경로는 기록할 수 있습니다.</p>
+    <p>여행 앨범은 직접 정한 기간 또는 첫 기록 시작일부터 마지막 기록 종료일까지의 사진을 보여 줍니다. 이 기간 중 기록을 쉬는 동안 찍은 사진, 저장한 이미지와 스크린샷도 포함될 수 있습니다.</p>
+    <p>기기에서 촬영 시각, 위치, 스크린샷 여부 등을 확인해 사진을 날짜별로 모으고 기록과 연결합니다. 시간대 차이를 고려해 여행 기간 앞뒤로 최대 26시간의 사진 정보도 확인합니다. 경로를 편집하며 사진으로 경유지를 찾을 때는 여행 기간 밖이라도 지정한 시간대의 사진을 조회합니다. 사진에 위치가 없으면 당시 경로로 추정할 수 있습니다.</p>
+    <p>직접 지정한 기간과 시간대, 정렬 순서, 스크린샷 제외 설정은 여행 기록과 별도로 보관합니다. 즐겨찾기와 앨범에서 제외한 사진은 보관함 식별자와 여행 ID로 만든 해시값으로 구분합니다. 같은 사진이라도 여행별로 따로 관리하며 사진 앱의 즐겨찾기는 바꾸지 않습니다. 사진 접근을 줄이거나 원본을 삭제해도 이 설정과 해시값은 기기에 남을 수 있습니다.</p>
+    <p>‘설정 → 사진 핀 자동 추가’를 켜면 파일명과 사진 정보로 기록 중 촬영한 사진을 찾습니다. 기록을 마칠 때와 저장한 기록을 다시 열 때도 빠진 사진을 확인합니다. 핀에는 시각, 좌표, 위치 출처와 사진을 다시 찾기 위한 기록별 해시값을 저장합니다. 앨범을 열어도 자동 추가가 켜지지 않습니다.</p>
+    <p>앨범과 핀은 사진 보관함에서 사진을 불러옵니다. 열람용 사진이나 썸네일은 따로 저장하지 않으며 iCloud에만 있는 원본은 자동으로 내려받지 않습니다.</p>
+    <h2>사진을 공유하거나 지울 때</h2>
+    <p><strong>사진 공유</strong>를 선택하면 직접 고른 사진의 현재 버전만 iOS 공유 창에 전달합니다. 사진 파일에는 촬영 시각과 위치 등 세부 정보가 포함될 수 있습니다. 앱의 경로 파일이나 메모는 첨부하지 않습니다. 공유할 사진은 파일 보호가 적용된 기기 내 임시 폴더에 복사하고 공유 완료·취소 또는 준비 실패 시 삭제합니다. 강제 종료 등으로 임시 파일이 남으면 다음 앱 실행 때 다시 정리합니다. 이미 전송한 사본은 공유 대상에서 별도로 관리합니다.</p>
+    <p><strong>제외</strong>하면 해당 여행 앨범에서만 사진을 숨깁니다. 이 여행에서는 해당 사진의 핀을 자동으로 추가하지 않습니다. 사진 보관함의 원본과 기존 핀은 남습니다. 바로 ‘실행 취소’를 누르거나 ‘앨범 설정 → 제외한 사진’에서 사진을 선택하고 ‘다시 표시’를 누르세요.</p>
+    <p><strong>삭제</strong>를 선택하고 iOS에서 확인하면 사진 보관함에서 원본이 삭제됩니다. 다른 여행 앨범에서도 사라지며 iCloud 사진을 쓰면 동기화된 기기에도 반영됩니다. 복구하려면 iPhone 사진 앱의 <a href="https://support.apple.com/ko-kr/104967">‘최근 삭제된 항목’</a>을 확인하세요. 여행 앱에서 기록을 복원해도 사진 원본은 복구되지 않습니다. 원본을 지우거나 자동 추가를 꺼도 기존 기록의 핀과 메모는 남습니다.</p>
+    <h2>기록 알림</h2>
+    <p>‘설정 → 종료 알림’을 켜면 기기가 지정한 현지 시각에 알림을 보냅니다. 알림이 허용된 상태에서는 위치 권한이나 저장 문제로 백그라운드 기록이 중단될 때도 기기에서 알려 줍니다. ‘종료 알림’에서 ‘기록 중단 알림’을 따로 끌 수 있습니다. 알림 권한은 iPhone 설정에서 변경할 수 있습니다.</p>
+    <h2>지도와 업데이트</h2>
+    <p>지도를 불러올 때 화면에 표시할 지역과 기기·네트워크 정보가 Apple에 전달될 수 있습니다. 기록이나 여행 앨범에서 방문 장소 이름을 자동으로 찾을 때는 해당 장소의 중심 좌표와 검색 범위를 Apple 지도에 보냅니다. 직접 입력한 이름과 선택한 장소의 이름·식별자는 기록에 저장합니다.</p>
+    <p>경로를 편집하며 Apple 지도에서 장소를 검색하면 검색어와 기준 지역을, 길찾기 후보를 요청하면 해당 구간의 출발·도착 좌표와 이동 수단을 보냅니다. 이 요청에 사진, 메모나 전체 여행 경로를 첨부하지 않습니다. 전철 노선 대조는 기기에서 처리합니다. <a href="https://www.apple.com/legal/privacy/data/ko/apple-maps/">Apple 지도 및 개인정보 보호</a></p>
+    <p>업데이트, 공지와 App Store 주소를 확인할 때 대한민국에 있는 개발자 소유 서버(보부상)에 iOS 여부, 배포 환경과 요청에 따라 앱 버전을 보냅니다. 공지 이미지를 불러올 때는 해당 공지의 이미지 주소를 요청합니다. 서버는 요청 종류와 성공 여부별로 일일 호출 수만 집계하고, 이 집계에 방문자 IP 주소를 별도로 저장하지 않습니다. 다만 장애 진단을 위한 서버 로그에 IP 주소와 접속 시각이 기록될 수 있으며, 진단 목적이 끝나면 삭제합니다. 해당 요청에는 여행 기록이나 사진이 포함되지 않습니다.</p>
+    <h2>광고와 개인정보 선택</h2>
+    <p>하단 광고에는 Google AdMob을, 개인정보 선택에는 Google의 사용자 메시지 플랫폼을 사용합니다. 앱은 App Tracking Transparency(ATT) 동의를 요청하지 않으며, 광고 식별자(IDFA)를 이용해 사용자를 추적하지 않습니다.</p>
+    <p>동의 여부와 관계없이 개인 맞춤 광고를 요청하지 않고, 광고 SDK의 기기 위치 서비스 기반 대략적 위치 수집과 게시자 자체 ID 사용도 꺼 두었습니다. 개인정보 선택 안내는 광고 측정과 부정 사용 방지 등 비개인화 광고 처리에 관한 선택을 위한 것이며, 동의해도 개인 맞춤 광고가 켜지지 않습니다.</p>
+    <p>Google과 광고 파트너는 IP 주소로 대략적인 지역을 추정할 수 있습니다. 광고 SDK는 앱 범위 기기 식별자 또는 같은 개발자의 앱에서 공통으로 쓰이는 기기 식별자와 사용자의 개인정보 선택 정보를 기기에 저장할 수 있습니다.</p>
+    <p>해당 지역에서 앱의 ‘설정 → 광고 개인정보 설정’이 표시되면 선택을 확인하고 변경할 수 있습니다. 미국의 지원 대상 주에서는 개인정보 판매 또는 공유를 거부할 수 있습니다. 거부해도 여행을 기록할 수 있으며 광고가 제한되거나 표시되지 않을 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google의 정보 사용 방식</a></p>
+    <h2 id="transfers-ko">제3자 처리와 국외 이전</h2>
+    <p>아래 기능을 사용할 때 필요한 정보가 인터넷을 통해 각 서비스에 전송되어 국외에서 처리될 수 있습니다. 제공자 이름을 누르면 해당 개인정보처리방침과 문의 방법을 확인할 수 있습니다.</p>
+    <table aria-labelledby="transfers-ko">
+      <thead><tr><th scope="col">제공자와 국가</th><th scope="col">전송 시점·항목과 목적</th><th scope="col">보유 기간과 거부 방법</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="https://policies.google.com/privacy?hl=ko">Google LLC</a><span>미국을 비롯한 Google 데이터센터 소재 국가</span></th>
+          <td><b>광고와 개인정보 선택</b>광고 요청, 표시 또는 선택 사항 확인 시 IP 주소와 대략적 지역, 앱 또는 개발자 범위 기기 식별자, 광고 노출·상호작용, 성능·오류 정보와 선택 정보를 처리합니다. 비개인화 광고 제공과 측정, 부정 사용 방지 및 오류 진단에 사용합니다.</td>
+          <td><a href="https://policies.google.com/technologies/retention?hl=ko">Google의 보유 정책</a>에 따라 항목과 목적별로 달라집니다. ‘광고 개인정보 설정’이 표시되는 지역에서 선택을 변경할 수 있습니다. 거부해도 일부 광고와 부정 사용 방지를 위한 처리는 계속될 수 있습니다.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://www.apple.com/legal/privacy/kr/">Apple Inc.</a><span>미국 등 Apple 서버 소재 국가</span></th>
+          <td><b>Apple 지도</b>지도를 표시하고 주변 장소나 경로를 찾을 때 표시 지역, 기기·네트워크 정보, 방문 좌표와 검색 범위, 검색어, 구간의 출발·도착 좌표와 이동 수단 중 필요한 항목을 사용합니다.</td>
+          <td><a href="https://www.apple.com/legal/privacy/kr/">Apple의 보유 정책</a>에 따라 목적 달성과 법적 의무 이행에 필요한 기간 보관합니다. 지도 요청을 원하지 않으면 오프라인으로 이용하세요. 새 지도 배경, 장소 이름이나 경로 후보가 표시되지 않을 수 있지만 위치 신호가 있으면 기록할 수 있습니다.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub, Inc.</a><span>미국 등 GitHub의 처리 국가</span></th>
+          <td><b>GitHub Pages</b>지원 페이지나 이 방침을 열 때 사이트 보안을 위해 방문자의 IP 주소를 기록합니다.</td>
+          <td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#security-and-retention">GitHub의 보유 정책</a>에 따라 보안과 법적 의무에 필요한 기간 보관합니다. 사이트에 방문하지 않으면 해당 접속은 발생하지 않습니다. 앱 기록 기능은 그대로 쓸 수 있습니다.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>개발자는 개인정보를 공유하는 제3자가 이 방침과 같은 수준으로 개인정보를 보호하도록 요구합니다.</p>
+    <h2>기록을 지우거나 내보낼 때</h2>
+    <p>여행과 기록은 삭제할 때까지 기기에 보관합니다. ‘경로에서 제외’는 원본 GPS를 지우지 않습니다. ‘기록 설정 → 제외한 구간’에서 복원할 수 있습니다.</p>
+    <p>기록을 마친 뒤 여행이나 기록의 설정에서 삭제하면 <strong>‘설정 → 최근 삭제 항목’에서 30일 동안 복원</strong>할 수 있습니다. 핀은 개별 삭제할 수 없으며 기록과 함께 보관됩니다. 여행을 삭제하면 그 안의 기록과 앨범 설정도 함께 보관됩니다. 여행보다 먼저 따로 삭제한 기록은 여행을 복원한 뒤 해당 기록의 복원 기한 안에 따로 복원하세요.</p>
+    <p>삭제 후 30일이 지나면 복원할 수 없습니다. 앱을 열거나 기록을 마칠 때 기한이 지난 항목을 기기에서 삭제합니다. 기록 중이거나 이어하기를 기다리는 기록이 있으면 정리를 미룹니다. 앱을 열지 않으면 만료된 항목이 기기에 남을 수 있습니다. 정리에 실패하면 앱에서 알리고 다음에 다시 시도합니다.</p>
+    <p>여행이나 기록을 지워도 사진 보관함의 원본은 그대로 남습니다. 앱 자체를 삭제하면 이 기기의 앱 내 기록과 앨범 설정이 삭제됩니다.</p>
+    <p>‘기록 설정 → 기록 공유’에서 내보낸 파일에는 경로, 시각, 저장한 핀과 일반 메모 등이 포함될 수 있습니다. 사진 핀은 종류, 시각과 시간대, 확인 가능한 위치만 남기며 추정 위치는 별도로 표시합니다. 사진, 사진 연결 정보, 사진 핀 제목·메모와 수정 전 위치·시각, 앨범 설정은 포함하지 않습니다. 전송 대상과 보관 위치는 직접 선택합니다. 이미 내보낸 파일이나 기기 백업은 저장한 곳에서 따로 관리해 주세요.</p>
+    <h2>문의와 방침 변경</h2>
+    <p><strong>개인정보 보호책임자: 김선규(Sean)</strong> · <a href="mailto:ksg3452@gmail.com">ksg3452@gmail.com</a></p>
+    <p>열람·정정·삭제·처리 정지 요청은 이메일로 접수하며, 본인 확인에 필요한 최소한의 정보만 요청합니다. 기기에만 있는 기록은 앱에서 직접 확인·삭제할 수 있습니다. 개발자는 이 기록을 원격으로 조회하거나 복원할 수 없습니다.</p>
+    <p>서버 통신은 암호화된 연결을 사용하고 개발자 서버의 관리 접근은 개발자로 제한합니다. 기기에 저장된 기록은 iOS 앱 샌드박스 안에 보관됩니다.</p>
+    <p>문의 이메일 주소와 내용은 답변에만 사용합니다. 문의 처리가 끝난 뒤 30일 이내에 삭제합니다. 법령에 따라 보관해야 할 때는 해당 기간만 보관합니다.</p>
+    <p>변경 사항은 적용일 7일 전부터 이 페이지에 게시합니다.</p>
+    <h2>변경 이력</h2>
+    <ul class="history">
+      <li>2027년 1월 3일 · 여행 앨범, 지도 검색, 기록 복원·삭제와 설정 경로 반영</li>
+      <li>2026년 12월 17일 · 최초 시행</li>
+    </ul>
   </article>
   <article id="en" lang="en">
     <a href="#ko" lang="ko">한국어</a>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: December 17, 2026</p>
-    <p><strong>No account is required. Your travel journal is stored on your iPhone.</strong> The app does not send your routes, pins, notes or photos to the developer’s server or include them in ad requests.</p>
+    <p class="date">Effective <time datetime="2027-01-03">January 3, 2027</time> · Korea Standard Time</p>
+    <aside class="revision" aria-label="Policy changes">
+      <p><b>Notice of changes</b> · <time datetime="2026-12-26">December 26, 2026</time></p>
+      <p>This revision explains how trip albums access, share and delete photos, how long you can restore deleted trips and recordings, what map searches send to Apple and where to find the settings.</p>
+    </aside>
+    <details>
+      <summary>Read the policy in effect through January 2, 2027</summary>
+      <p class="date">December 17, 2026 – January 2, 2027 · Korea Standard Time</p>
+      <p><strong>No account is required. Your travel journal is stored on your iPhone.</strong> The app does not send your routes, pins, notes or photos to the developer’s server or include them in ad requests.</p>
     <p>If you enable iCloud Backup or make a device backup, it may include your journal. Manage and delete backups through your Apple Account and device settings.</p>
     <p>Menu names appear in Korean to match the app. English translations follow in parentheses.</p>
     <h2>Recording a trip</h2>
@@ -126,9 +218,9 @@
     <p>The app disables the ad SDK’s automatic collection of approximate location from device location services and the use of publisher first-party IDs. Privacy choices relate to how non-personalized ads are handled, including measurement and fraud prevention.</p>
     <p>Google and its ad partners may infer your approximate region from your IP address. The ad SDK may store app-scoped device identifiers or identifiers shared by apps from the same developer, as well as your privacy choices, on your device.</p>
     <p>Where available, open 설정 → 광고 개인정보 설정 (Settings → Ad Privacy Settings) to review or change your choices. In supported US states, you can opt out of the sale or sharing of personal information. Recording remains available if you opt out. Ads may be limited or unavailable. <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information</a></p>
-    <h2 id="transfers-en">Third-party processing and international transfers</h2>
+    <h2 id="old-transfers-en">Third-party processing and international transfers</h2>
     <p>When you use the features below, information may be sent over the internet to the relevant provider and processed outside your country. Each provider’s name links to its privacy policy and contact information.</p>
-    <table aria-labelledby="transfers-en">
+    <table aria-labelledby="old-transfers-en">
       <thead><tr><th scope="col">Provider and location</th><th scope="col">When, what and why</th><th scope="col">Retention and choices</th></tr></thead>
       <tbody>
         <tr>
@@ -160,6 +252,77 @@
     <p>Changes will be posted on this page seven days before they take effect.</p>
     <h2>Revision history</h2>
     <ul class="history"><li>December 17, 2026 · Initial policy</li></ul>
+    </details>
+    <p><strong>No account is required. Your journal and album preferences stay on your iPhone.</strong> The app does not send your routes, pins, notes, photos or album preferences to the developer’s server or include them in ad requests.</p>
+    <p>If you enable iCloud Backup or make a device backup, it may include your journal and album preferences. Manage and delete backups through your Apple Account and device settings.</p>
+    <p>Menu names appear in Korean to match the app. English translations follow in parentheses.</p>
+    <h2>Recording a trip</h2>
+    <p>The app requests “While Using the App” location access. It does not request “Always” access. Once you start a recording with Precise Location enabled, recording continues while your screen is locked or you use other apps. Ending a recording stops location collection. You need Precise Location to start or resume recording.</p>
+    <p>The app uses your location, timestamps, time zone, location accuracy and, when available, altitude and speed to calculate your route, distance, stops and time spent at each stop. Your iPhone stores trip names and countries, titles, routes, travel modes, pins, notes and edits.</p>
+    <p>Optional Motion &amp; Fitness access helps estimate travel modes and train departures and stops. The app stores only these estimates. It does not save raw motion sensor data. Location recording works without this permission.</p>
+    <p>To help diagnose interruptions, the app keeps the time and type of the last 48 recording events on your device. These include starts, stops, permission issues and storage errors. This log contains no locations, photo details or notes. It is excluded from backups and recording exports.</p>
+    <h2>Travel albums and photo pins</h2>
+    <p>Photo access is optional. The app asks iOS for read and write access when you tap 사진 접근 허용 (Allow photo access) in an album or enable 사진 핀 자동 추가 (Add photo pins automatically). With limited access, only the photos you allow are visible. Use 사진 선택 (Select photos) to change that selection or manage access in iPhone Settings. You can record a route without photo access.</p>
+    <p>The album shows photos from the dates you choose or from the first day of recording through the last. This can include saved images, screenshots and photos taken while you were not recording.</p>
+    <p>On your device, the app checks capture times, locations and details such as whether an image is a screenshot. It uses them to group photos by day and link them to recordings. To account for time zone differences, it also checks metadata for up to 26 hours on either side of the trip. When you look for a waypoint using photos, it checks photos in your chosen time range, even outside the trip dates. The app may estimate missing locations from the route.</p>
+    <p>The app stores your chosen dates and time zones, sort order and screenshot preference separately from your journal. For each favorite or excluded photo, it stores a hash made from the photo library identifier and trip ID. Choices apply to one trip and leave favorites in Photos unchanged. These preferences and hashes may remain on your device if you limit access or delete the original.</p>
+    <p>When you enable 설정 → 사진 핀 자동 추가 (Settings → Add photo pins automatically), the app uses filenames and metadata to find camera photos taken during a recording. It also checks for missing pins when you finish or reopen a recording. Each pin stores the time, coordinates, location source and a recording-specific hash used to find the photo again. Opening the album leaves this setting unchanged.</p>
+    <p>Albums and pins load images from your photo library. The app keeps no separate photo or thumbnail files for viewing and does not automatically download originals from iCloud.</p>
+    <h2>Sharing and deleting photos</h2>
+    <p><strong>사진 공유 (Share photos)</strong> passes the current versions of your selected images to the iOS share sheet. Files may contain metadata such as capture time and location. The app does not attach route files or journal notes. It stages copies in a temporary folder on your device using iOS file protection and removes them when sharing finishes, you cancel or preparation fails. If sharing is interrupted, the app tries to remove any leftover temporary files at its next launch. Manage copies you already sent at their destination.</p>
+    <p><strong>제외 (Exclude)</strong> hides a photo in this trip’s album and skips it when adding automatic pins for this trip. The original and saved pins remain. Tap 실행 취소 (Undo) right away, or select the photo in 앨범 설정 → 제외한 사진 (Album settings → Excluded photos) and tap 다시 표시 (Show again).</p>
+    <p><strong>삭제 (Delete)</strong> asks iOS to remove the originals from your photo library. After you confirm deletion, the photos disappear from all trip albums and, if you use iCloud Photos, from synced devices. Check <a href="https://support.apple.com/en-us/104967">Recently Deleted in Photos</a> for recovery options. Restoring a recording in this app does not restore the photos. Existing pins and notes remain if you delete the originals or turn off automatic pins.</p>
+    <h2>Recording reminders</h2>
+    <p>Enable 설정 → 종료 알림 (Settings → Recording reminders) to receive a reminder at the local time you set. If notifications are allowed, your iPhone can also alert you when location permissions or a storage issue interrupt background recording. You can turn off 기록 중단 알림 (Interruption alerts) separately under 종료 알림. Manage notification permission in iPhone Settings.</p>
+    <h2>Maps and updates</h2>
+    <p>Apple Maps may receive the area displayed and device and network information to load the map. When the app automatically looks up a place name in a recording or trip album, it sends the center and search radius of that visit to Apple Maps. Names you enter and the names and identifiers of places you choose are saved with the recording.</p>
+    <p>While editing a route, searching Apple Maps sends your search terms and map area to Apple. Requesting directions sends the start and end coordinates and travel mode for that segment. The app does not attach photos, notes or your full trip route to these requests. Rail matching runs on your iPhone. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps &amp; Privacy</a></p>
+    <p>To check for updates, notices and the App Store link, the app sends the iOS platform, release environment and, where needed, the app version to Bobusang, the developer’s own server in South Korea. Loading a notice image requests that image from the same server. The server counts daily requests by type and outcome. These counts do not store visitor IP addresses. Diagnostic logs may contain IP addresses and access times. The developer deletes those logs once troubleshooting is complete. These requests contain no journal entries or photos.</p>
+    <h2>Advertising and privacy choices</h2>
+    <p>The app uses Google AdMob for banner ads and Google’s User Messaging Platform for privacy choices. The app does not request App Tracking Transparency permission and does not use the advertising identifier (IDFA) to track you. Ads are non-personalized regardless of your choices, and consent does not enable personalized ads.</p>
+    <p>The app disables the ad SDK’s automatic collection of approximate location from device location services and the use of publisher first-party IDs. Privacy choices relate to how non-personalized ads are handled, including measurement and fraud prevention.</p>
+    <p>Google and its ad partners may infer your approximate region from your IP address. The ad SDK may store app-scoped device identifiers or identifiers shared by apps from the same developer, as well as your privacy choices, on your device.</p>
+    <p>Where available, open 설정 → 광고 개인정보 설정 (Settings → Ad Privacy Settings) to review or change your choices. In supported US states, you can opt out of the sale or sharing of personal information. Recording remains available if you opt out. Ads may be limited or unavailable. <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information</a></p>
+    <h2 id="transfers-en">Third-party processing and international transfers</h2>
+    <p>When you use the features below, information may be sent over the internet to the relevant provider and processed outside your country. Each provider’s name links to its privacy policy and contact information.</p>
+    <table aria-labelledby="transfers-en">
+      <thead><tr><th scope="col">Provider and location</th><th scope="col">When, what and why</th><th scope="col">Retention and choices</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="https://policies.google.com/privacy?hl=en">Google LLC</a><span>United States and other countries with Google data centers</span></th>
+          <td><b>Ads and privacy choices</b>When the app requests or shows ads or checks your choices, Google may process your IP address, approximate region, app- or vendor-scoped device identifiers, ad impressions and interactions, performance and crash data, and privacy choices. This helps deliver and measure non-personalized ads, prevent fraud and diagnose issues.</td>
+          <td>Retention varies by data type and purpose under <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention policy</a>. Change your choices in Ad Privacy Settings where available. Some ad delivery and fraud prevention activities may continue after you opt out.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://www.apple.com/legal/privacy/en-ww/">Apple Inc.</a><span>United States and other countries with Apple servers</span></th>
+          <td><b>Apple Maps</b>Depending on the request, Apple uses the map area, device and network information, visit coordinates and search radius, search terms, segment endpoints and travel mode to display maps, find places and suggest routes.</td>
+          <td>Apple retains data as needed for its stated purposes and legal obligations under <a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a>. Use the app offline to avoid map requests. New map imagery, place names and directions may be unavailable, but recording works with a location signal.</td>
+        </tr>
+        <tr>
+          <th scope="row"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub, Inc.</a><span>United States and other countries where GitHub processes data</span></th>
+          <td><b>GitHub Pages</b>When you open the support site or this policy, GitHub logs your IP address for site security.</td>
+          <td>GitHub retains data as needed for security and legal obligations under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#security-and-retention">its retention policy</a>. You can avoid these requests by skipping the site. Recording works without visiting it.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The developer requires third parties that receive personal information to provide the same level of protection as this policy.</p>
+    <h2>Deletion and export</h2>
+    <p>Trips and recordings stay on your device until you delete them. 경로에서 제외 (Exclude from route) preserves the original GPS points. Restore a segment in 기록 설정 → 제외한 구간 (Recording settings → Excluded segments).</p>
+    <p>Once recording ends, you can delete a trip or recording in its settings. <strong>Restore it within 30 days in 설정 → 최근 삭제 항목 (Settings → Recently Deleted).</strong> Pins stay with their recording and cannot be deleted individually. A deleted trip retains its recordings and album preferences. If you deleted a recording separately before deleting its trip, restore the trip first and then restore that recording before its own deadline.</p>
+    <p>After 30 days, you can no longer restore the item. The app removes expired items from your device when it becomes active with no recording in progress or awaiting recovery, or when you finish a recording in the app. Cleanup can be delayed if you do not open the app or if it fails. If it fails, the app alerts you and tries again later.</p>
+    <p>Deleting a trip or recording leaves the originals in Photos. Deleting the app removes its journal and album preferences from this device.</p>
+    <p>기록 설정 → 기록 공유 (Recording settings → Share recording) exports may include your route, timestamps, saved pins and general notes. A photo pin includes only its type, time, time zone and available coordinates. Estimates are marked. Exports omit images, photo identifiers and links, photo pin titles and notes, prior photo pin coordinates and times, and album preferences. You choose where to save or send files. Manage exported copies and device backups separately.</p>
+    <h2>Contact and policy changes</h2>
+    <p><strong>Privacy officer: Seon Kyu Kim (Sean)</strong> · <a href="mailto:ksg3452@gmail.com">ksg3452@gmail.com</a></p>
+    <p>Email requests for access, correction, deletion or restriction of processing to the address above. The developer asks only for the minimum information needed to verify your identity. You can review and delete local records directly in the app. The developer cannot remotely retrieve or restore them.</p>
+    <p>Connections to the server are encrypted. Only the developer has administrative access to the developer’s server. The app stores local records in its iOS sandbox.</p>
+    <p>The developer uses your email address and message only to respond to your inquiry and deletes them within 30 days of resolution, unless the law requires retention for a specific period.</p>
+    <p>Changes will be posted on this page seven days before they take effect.</p>
+    <h2>Revision history</h2>
+    <ul class="history">
+      <li>January 3, 2027 · Trip albums, map searches, recording recovery and deletion, and settings</li>
+      <li>December 17, 2026 · Initial policy</li>
+    </ul>
   </article>
 </main>
 </body>
